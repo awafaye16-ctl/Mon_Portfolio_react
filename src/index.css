@@ -1,0 +1,72 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* global tweaks */
+/* html, body, #root { height: 100%; }
+body {
+  @apply bg-bg text-text font-body;
+} */
+
+/* small helpers */
+/* .card {
+  @apply bg-white rounded-2xl shadow-md p-4;
+} */ 
+
+/* src/index.css */
+
+/* Importation de Tailwind (utile si tu l’as installé) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Définition de la police globale */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9fafb;
+  color: #1f2937;
+  margin: 0;
+  padding: 0;
+}
+
+/* Apparence des liens */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  color: #2563eb; /* bleu doux au survol */
+}
+
+/* Titres */
+h1, h2, h3 {
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Cartes */
+.card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* Boutons principaux */
+.btn-primary {
+  background-color: #2563eb;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background-color: #1e40af;
+}

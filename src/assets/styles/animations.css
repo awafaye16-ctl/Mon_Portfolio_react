@@ -1,0 +1,32 @@
+/* src/assets/styles/animations.css
+   Animations légères réutilisables
+*/
+
+/* fade in up */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* scale in */
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(.98); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* slide from left */
+@keyframes slideLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* classes utilitaires */
+.anim-fade-up { animation: fadeUp 0.6s ease-out both; }
+.anim-scale-in { animation: scaleIn 0.45s cubic-bezier(.2,.9,.2,1) both; }
+.anim-slide-left { animation: slideLeft 0.6s ease-out both; }
+
+/* hover subtle lift for cards */
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover { transform: translateY(-6px); box-shadow: var(--card-shadow); }

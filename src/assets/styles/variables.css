@@ -1,0 +1,28 @@
+/* src/styles/variables.css */
+
+/* 🎨 Palette de couleurs globale */
+:root {
+  --primary-color: #0056b3;
+  --accent-color: #ff8c00;
+  --background-dark: #1a1a1a;
+  --text-light: #f5f5f5;
+  --card-bg: #ffffff;
+  --shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 🌍 Style global de base */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--background-dark);
+  color: var(--text-light);
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  color: var(--primary-color);
+}
+
+.highlight {
+  color: var(--accent-color);
+}
